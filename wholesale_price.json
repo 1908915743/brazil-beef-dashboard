@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:10:11+00:00",
+  "updated_at": "2026-11-29T16:01:06+00:00",
   "update_status": "ok",
   "items": [
     {
@@ -24,7 +24,7 @@
       "name": "Boi casado capão（阉牛整胴体批发价）",
       "value": 26.1,
       "unit": "R$/kg",
-      "quote_date": "2026-11-26",
+      "quote_date": "2026-11-27",
       "change_value": null,
       "change_pct": null,
       "status": "已更新",
@@ -33,7 +33,7 @@
       "change_direction": "flat",
       "page_status": "estável",
       "previous_value": 26.1,
-      "previous_quote_date": "2026-11-25"
+      "previous_quote_date": "2026-11-26"
     }
   ]
 }
