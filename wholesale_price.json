@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:55:23+00:00",
+  "updated_at": "2026-12-13T22:36:22+00:00",
   "update_status": "ok",
   "items": [
     {
@@ -33,7 +33,7 @@
       "change_direction": "flat",
       "page_status": "estável",
       "previous_value": 26.25,
-      "previous_quote_date": "2026-12-10"
+      "previous_quote_date": "2026-12-11"
     }
   ]
 }
