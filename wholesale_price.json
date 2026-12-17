@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-16T17:47:13+00:00",
+  "updated_at": "2026-12-17T13:59:02+00:00",
   "update_status": "ok",
   "items": [
     {
       "id": "china_beef_wholesale",
       "name": "全国牛肉平均批发价格",
-      "value": 75.89,
+      "value": 76.49,
       "unit": "元/公斤",
-      "quote_date": "2026-12-16",
-      "change_value": -0.11,
-      "change_pct": 0.1,
+      "quote_date": "2026-12-17",
+      "change_value": 0.6,
+      "change_pct": 0.8,
       "status": "已更新",
       "source_name": "农业农村部农产品批发市场每日报告",
       "source_url": "https://pfsc.agri.cn/#/analysisReport",
-      "change_direction": "down",
-      "daily_brief": "猪肉平均价格为15.39元/公斤，比昨天下降0.1%；牛肉75.89元/公斤，比昨天下降0.1%；羊肉68.17元/公斤，比昨天上升0.1%；鸡蛋9.12元/公斤，比昨天上升0.4%；白条鸡17.17元/公斤，比昨天下降0.2%。",
+      "change_direction": "up",
+      "daily_brief": "猪肉平均价格为15.53元/公斤，比昨天上升0.9%；牛肉76.49元/公斤，比昨天上升0.8%；羊肉68.23元/公斤，比昨天上升0.1%；鸡蛋9.01元/公斤，比昨天下降1.2%；白条鸡17.21元/公斤，比昨天上升0.2%。",
       "report_title": "",
-      "previous_value": 76.0,
-      "previous_quote_date": "2026-12-15"
+      "previous_value": 75.89,
+      "previous_quote_date": "2026-12-16"
     },
     {
       "id": "brazil_carcaca_casada",
       "name": "Boi casado capão（阉牛整胴体批发价）",
       "value": 26.25,
       "unit": "R$/kg",
-      "quote_date": "2026-12-15",
+      "quote_date": "2026-12-16",
       "change_value": null,
       "change_pct": null,
       "status": "已更新",
@@ -33,7 +33,7 @@
       "change_direction": "flat",
       "page_status": "estável",
       "previous_value": 26.25,
-      "previous_quote_date": "2026-12-14"
+      "previous_quote_date": "2026-12-15"
     }
   ]
 }
