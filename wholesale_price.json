@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-17T13:59:02+00:00",
-  "update_status": "ok",
+  "updated_at": "2026-12-18T13:40:21+00:00",
+  "update_status": "partial",
   "items": [
     {
       "id": "china_beef_wholesale",
       "name": "全国牛肉平均批发价格",
-      "value": 76.49,
+      "value": 76.22,
       "unit": "元/公斤",
-      "quote_date": "2026-12-17",
-      "change_value": 0.6,
-      "change_pct": 0.8,
+      "quote_date": "2026-12-18",
+      "change_value": -0.27,
+      "change_pct": 0.4,
       "status": "已更新",
       "source_name": "农业农村部农产品批发市场每日报告",
       "source_url": "https://pfsc.agri.cn/#/analysisReport",
-      "change_direction": "up",
-      "daily_brief": "猪肉平均价格为15.53元/公斤，比昨天上升0.9%；牛肉76.49元/公斤，比昨天上升0.8%；羊肉68.23元/公斤，比昨天上升0.1%；鸡蛋9.01元/公斤，比昨天下降1.2%；白条鸡17.21元/公斤，比昨天上升0.2%。",
+      "change_direction": "down",
+      "daily_brief": "猪肉平均价格为15.24元/公斤，比昨天下降1.9%；牛肉76.22元/公斤，比昨天下降0.4%；羊肉67.86元/公斤，比昨天下降0.5%；鸡蛋9.02元/公斤，比昨天上升0.1%；白条鸡16.84元/公斤，比昨天下降2.1%。",
       "report_title": "",
-      "previous_value": 75.89,
-      "previous_quote_date": "2026-12-16"
+      "previous_value": 76.49,
+      "previous_quote_date": "2026-12-17"
     },
     {
       "id": "brazil_carcaca_casada",
@@ -27,7 +27,7 @@
       "quote_date": "2026-12-16",
       "change_value": null,
       "change_pct": null,
-      "status": "已更新",
+      "status": "更新失败，保留上次有效数据",
       "source_name": "AkinoGuia（页面标注来源 Scot Consultoria）",
       "source_url": "https://akinoguia.com.br/cotacoes/agropecuarias/atacado",
       "change_direction": "flat",
