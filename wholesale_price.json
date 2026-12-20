@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T12:57:48+00:00",
-  "update_status": "partial",
+  "updated_at": "2026-12-20T13:02:49+00:00",
+  "update_status": "ok",
   "items": [
     {
       "id": "china_beef_wholesale",
@@ -24,16 +24,16 @@
       "name": "Boi casado capão（阉牛整胴体批发价）",
       "value": 26.25,
       "unit": "R$/kg",
-      "quote_date": "2026-12-16",
+      "quote_date": "2026-12-18",
       "change_value": null,
       "change_pct": null,
-      "status": "更新失败，保留上次有效数据",
+      "status": "已更新",
       "source_name": "AkinoGuia（页面标注来源 Scot Consultoria）",
       "source_url": "https://akinoguia.com.br/cotacoes/agropecuarias/atacado",
       "change_direction": "flat",
       "page_status": "estável",
       "previous_value": 26.25,
-      "previous_quote_date": "2026-12-15"
+      "previous_quote_date": "2026-12-16"
     }
   ]
 }
