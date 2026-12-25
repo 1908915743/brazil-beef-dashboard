@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-24T14:38:46+00:00",
+  "updated_at": "2026-12-25T14:30:58+00:00",
   "update_status": "ok",
   "items": [
     {
       "id": "china_beef_wholesale",
       "name": "全国牛肉平均批发价格",
-      "value": 75.93,
+      "value": 76.0,
       "unit": "元/公斤",
-      "quote_date": "2026-12-24",
-      "change_value": -0.17,
-      "change_pct": 0.2,
+      "quote_date": "2026-12-25",
+      "change_value": 0.07,
+      "change_pct": 0.1,
       "status": "已更新",
       "source_name": "农业农村部农产品批发市场每日报告",
       "source_url": "https://pfsc.agri.cn/#/analysisReport",
-      "change_direction": "down",
-      "daily_brief": "猪肉平均价格为15.39元/公斤，比昨天上升0.8%；牛肉75.93元/公斤，比昨天下降0.2%；羊肉68.88元/公斤，与昨天持平；鸡蛋9.05元/公斤，比昨天下降0.8%；白条鸡17.12元/公斤，比昨天下降0.7%。",
+      "change_direction": "up",
+      "daily_brief": "猪肉平均价格为15.33元/公斤，比昨天下降0.4%；牛肉76元/公斤，比昨天上升0.1%；羊肉68.89元/公斤，与昨天持平；鸡蛋9.14元/公斤，比昨天上升1.0%；白条鸡17.18元/公斤，比昨天上升0.4%。",
       "report_title": "",
-      "previous_value": 76.1,
-      "previous_quote_date": "2026-12-23"
+      "previous_value": 75.93,
+      "previous_quote_date": "2026-12-24"
     },
     {
       "id": "brazil_carcaca_casada",
@@ -33,7 +33,7 @@
       "change_direction": "flat",
       "page_status": "estável",
       "previous_value": 26.35,
-      "previous_quote_date": "2026-12-21"
+      "previous_quote_date": "2026-12-23"
     }
   ]
 }
