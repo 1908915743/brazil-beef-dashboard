@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:04:24+00:00",
-  "update_status": "ok",
+  "updated_at": "2027-01-01T15:36:10+00:00",
+  "update_status": "partial",
   "items": [
     {
       "id": "china_beef_wholesale",
@@ -27,7 +27,7 @@
       "quote_date": "2026-12-30",
       "change_value": null,
       "change_pct": null,
-      "status": "已更新",
+      "status": "更新失败，保留上次有效数据",
       "source_name": "AkinoGuia（页面标注来源 Scot Consultoria）",
       "source_url": "https://akinoguia.com.br/cotacoes/agropecuarias/atacado",
       "change_direction": "flat",
